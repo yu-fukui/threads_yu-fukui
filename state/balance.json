@@ -1,8 +1,8 @@
 {
   "リポジトリ": "yu-fukui/threads_yu-fukui",
-  "確認した時刻": "2026-11-29 03:19 JST",
-  "状態": "残高切れ",
+  "確認した時刻": "2026-11-30 03:47 JST",
+  "状態": "不明",
   "止まるか": "はい",
   "HTTP": 400,
-  "説明": "Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
+  "説明": "You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC."
 }
