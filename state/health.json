@@ -1,19 +1,14 @@
 {
   "リポジトリ": "yu-fukui/threads_yu-fukui",
-  "作成時刻": "2026-11-30 20:11 JST",
-  "今日": "2026-11-30",
+  "作成時刻": "2026-12-01 09:12 JST",
+  "今日": "2026-12-01",
   "状態": "ok",
   "明日のキュー": {
-    "対象日": "2026-12-01",
-    "本数": 4,
+    "対象日": "2026-12-02",
+    "本数": 0,
     "予定本数": 7,
-    "足りない": 3,
-    "時刻": [
-      "07:00",
-      "13:00",
-      "15:00",
-      "20:00"
-    ],
+    "足りない": 7,
+    "時刻": [],
     "同じ時刻が2本以上": [],
     "読めない行": [
       1,
@@ -35,48 +30,7 @@
       17,
       18
     ],
-    "投稿": [
-      {
-        "id": "p-2026120107-ow4y",
-        "時刻": "07:00",
-        "1行目": "【福井】敦賀から若狭の海側に泊まれる宿3選",
-        "文字数": 94,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2026120113-415g",
-        "時刻": "13:00",
-        "1行目": "【石川】金沢のまちなかに泊まれる宿3選",
-        "文字数": 105,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2026120115-8i7h",
-        "時刻": "15:00",
-        "1行目": "【福井】勝山・大野・永平寺のあたりに泊まれる宿3選",
-        "文字数": 103,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2026120120-jm5r",
-        "時刻": "20:00",
-        "1行目": "12月1日（火）。年内の締め切りまで、あと30日。",
-        "文字数": 243,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      }
-    ]
+    "投稿": []
   },
   "ワークフロー": [
     {
@@ -90,8 +44,8 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46330139794"
       },
       "最後の成功": "2026-11-30 06:27 JST",
-      "今日走ったか": true,
-      "24時間の実行": 3,
+      "今日走ったか": false,
+      "24時間の実行": 1,
       "24時間の失敗": 1,
       "最後の失敗": {
         "時刻": "2026-11-30 09:38 JST",
@@ -115,7 +69,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46364471874"
       },
       "最後の成功": "2026-11-30 15:10 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 1,
       "24時間の失敗": 0,
       "判定": "成功"
@@ -125,18 +79,18 @@
       "ファイル": "balance-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-11-30 03:47 JST",
+        "時刻": "2026-12-01 08:29 JST",
         "結果": "failure",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46297192332"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46537076064"
       },
       "最後の成功": "2026-11-26 04:59 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 1,
       "最後の失敗": {
-        "時刻": "2026-11-30 03:47 JST",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46297192332",
+        "時刻": "2026-12-01 08:29 JST",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46537076064",
         "理由": [
           "check: Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/c",
           "check: Process completed with exit code 1.",
@@ -156,8 +110,8 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46333308025"
       },
       "最後の成功": "2026-11-30 10:10 JST",
-      "今日走ったか": true,
-      "24時間の実行": 4,
+      "今日走ったか": false,
+      "24時間の実行": 1,
       "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-11-29 07:25 JST",
@@ -176,14 +130,14 @@
       "ファイル": "health-snapshot.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-11-30 20:10 JST",
+        "時刻": "2026-12-01 09:12 JST",
         "結果": "in_progress",
-        "きっかけ": "workflow_run",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46406884844"
+        "きっかけ": "schedule",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46543207334"
       },
-      "最後の成功": "2026-11-30 04:28 JST",
+      "最後の成功": "2026-11-30 20:10 JST",
       "今日走ったか": true,
-      "24時間の実行": 3,
+      "24時間の実行": 2,
       "24時間の失敗": 0,
       "判定": "実行中"
     },
@@ -198,7 +152,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46345927373"
       },
       "最後の成功": "2026-11-29 11:54 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 1,
       "24時間の失敗": 1,
       "最後の失敗": {
@@ -222,8 +176,8 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46296613544"
       },
       "最後の成功": "2026-11-30 03:40 JST",
-      "今日走ったか": true,
-      "24時間の実行": 1,
+      "今日走ったか": false,
+      "24時間の実行": 0,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -254,7 +208,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46406824981"
       },
       "最後の成功": "2026-11-22 20:10 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 1,
       "24時間の失敗": 1,
       "最後の失敗": {
@@ -273,12 +227,12 @@
       "ファイル": "threads-post.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-11-30 20:10 JST",
+        "時刻": "2026-12-01 09:10 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46406812194"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46542963337"
       },
-      "最後の成功": "2026-11-30 20:10 JST",
+      "最後の成功": "2026-12-01 09:10 JST",
       "今日走ったか": true,
       "24時間の実行": 100,
       "24時間の失敗": 0,
@@ -289,14 +243,14 @@
       "ファイル": "threads-refresh-token.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-11-23 20:53 JST",
+        "時刻": "2026-11-30 22:00 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/45169241317"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46424011166"
       },
-      "最後の成功": "2026-11-23 20:53 JST",
+      "最後の成功": "2026-11-30 22:00 JST",
       "今日走ったか": false,
-      "24時間の実行": 0,
+      "24時間の実行": 1,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -305,12 +259,12 @@
       "ファイル": "threads-review.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-11-30 19:15 JST",
+        "時刻": "2026-12-01 08:21 JST",
         "結果": "success",
-        "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46398258215"
+        "きっかけ": "schedule",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46535847872"
       },
-      "最後の成功": "2026-11-30 19:15 JST",
+      "最後の成功": "2026-12-01 08:21 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -341,16 +295,16 @@
       "ファイル": "pages-build-deployment",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-11-30 20:10 JST",
-        "結果": "in_progress",
+        "時刻": "2026-12-01 08:29 JST",
+        "結果": "success",
         "きっかけ": "dynamic",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46406872221"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/46537099995"
       },
-      "最後の成功": "2026-11-30 20:01 JST",
+      "最後の成功": "2026-12-01 08:29 JST",
       "今日走ったか": true,
-      "24時間の実行": 15,
+      "24時間の実行": 11,
       "24時間の失敗": 0,
-      "判定": "実行中"
+      "判定": "成功"
     }
   ]
 }
