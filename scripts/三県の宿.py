@@ -39,7 +39,7 @@ RAW = "https://raw.githubusercontent.com/"
 
 # 地域：名前・region.json と宿のリストの置き場・地域のアカウントの queue
 地域たち = [
-    {"名": "福井", "region": None, "宿": None, "queue": "fukui-fukui/threads"},
+    {"名": "福井", "region": None, "宿": None, "queue": "yu-fukui/threads"},
     {"名": "石川", "region": "yu-fukui/ishikawa-odekake", "宿": "yu-fukui/ishikawa-odekake",
      "queue": "yu-fukui/ishikawa-odekake"},
     {"名": "ぎふあいち", "region": "yu-fukui/gifu-aichi-odekake", "宿": "yu-fukui/gifu-aichi-odekake",

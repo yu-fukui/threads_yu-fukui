@@ -31,7 +31,7 @@ JST = ZoneInfo("Asia/Tokyo")
 アカウント = {
     # 名前: (リポジトリ, ブランチ)。3つとも公開リポジトリ
     "yu": ("yu-fukui/threads_yu-fukui", "main"),
-    "福井": ("fukui-fukui/threads", "main"),
+    "福井": ("yu-fukui/threads", "main"),
     "X": ("yu-fukui/x-yu__fukui-bot", "main"),
 }
 クリックの置き場 = Path("neta/クリック.jsonl")

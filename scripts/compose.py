@@ -929,7 +929,7 @@ OUTING_HOURS = (11, 17)   # 福井のおでかけ情報の枠（11時は 2026-11
 # 遠くから来る人も来そうな催し（会期の長い展示・イルミネーション・祭り）だけ。地元向けの催し・掲載中の有料案件の催しには付けない。
 # 17時の閲覧が下がったら止める（近くの宿の始まり を先の日にする）
 近くの宿の始まり = datetime(2026, 11, 26).date()
-_福井のqueue = "https://raw.githubusercontent.com/fukui-fukui/threads/main/posts/queue.jsonl"
+_福井のqueue = "https://raw.githubusercontent.com/yu-fukui/threads/main/posts/queue.jsonl"
 
 
 def 近くの宿の指示(target_date, 宿たち: list) -> list[str]:

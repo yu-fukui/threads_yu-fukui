@@ -6,7 +6,7 @@
   B … 新アカウント 2本：やり方・失敗と直し方（2日後の 12:10・21:10）
 を Sonnet＋考える量 low で作り、機械の検査を通ったものだけを posts/AI活用の案.jsonl に足す。
 
-**ここでは queue に入れない。** 始めの1〜2週間は、毎朝の作業（fukui-fukui/threads の scripts/判断待ち.py --yu）が
+**ここでは queue に入れない。** 始めの1〜2週間は、毎朝の作業（yu-fukui/threads の scripts/判断待ち.py --yu）が
 案をおでかけダッシュボードの判断待ちに出し、代表が「出す」を押したものだけが queue に入る。
 
 書かないもの（材料からも先に外し、できた文も機械で止める）：
@@ -34,7 +34,7 @@ API = "https://api.anthropic.com/v1/messages"
 使った材料 = Path("state/AI活用_使った材料.json")
 
 # 材料にする公開リポジトリ。非公開のものは読めない（404）ので、自然に外れる
-材料のリポジトリ = ["fukui-fukui/threads", "yu-fukui/threads_yu-fukui", "yu-fukui/ishikawa-odekake",
+材料のリポジトリ = ["yu-fukui/threads", "yu-fukui/threads_yu-fukui", "yu-fukui/ishikawa-odekake",
                  "yu-fukui/gifu-aichi-odekake"]
 見る日数 = 7
 材料の上限 = 15
