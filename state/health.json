@@ -1,15 +1,22 @@
 {
   "リポジトリ": "yu-fukui/threads_yu-fukui",
-  "作成時刻": "2026-12-24 03:01 JST",
+  "作成時刻": "2026-12-24 20:12 JST",
   "今日": "2026-12-24",
   "状態": "ok",
   "明日のキュー": {
     "対象日": "2026-12-25",
-    "本数": 1,
+    "本数": 8,
     "予定本数": 7,
-    "足りない": 6,
+    "足りない": 0,
     "時刻": [
-      "12:00"
+      "07:00",
+      "11:00",
+      "12:00",
+      "13:00",
+      "15:00",
+      "17:00",
+      "20:00",
+      "21:00"
     ],
     "同じ時刻が2本以上": [],
     "読めない行": [
@@ -34,6 +41,26 @@
     ],
     "投稿": [
       {
+        "id": "p-2026122507-szsh",
+        "時刻": "07:00",
+        "1行目": "【福井】露天風呂がある宿3選",
+        "文字数": 99,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": false,
+        "PRあり": true
+      },
+      {
+        "id": "p-2026122411-hwf3",
+        "時刻": "11:00",
+        "1行目": "福井市の「FUKUMACHI CHRISTMAS COLLECTION 2026",
+        "文字数": 128,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": true,
+        "PRあり": false
+      },
+      {
         "id": "p-2026122512-note-chatbot",
         "時刻": "12:00",
         "1行目": "募集要項をもとに答える、AIの問い合わせチャットを作りました。",
@@ -42,6 +69,56 @@
         "続きにリンク": true,
         "出典元あり": false,
         "PRあり": false
+      },
+      {
+        "id": "p-2026122513-yn32",
+        "時刻": "13:00",
+        "1行目": "【石川】金沢のまちなかに泊まれる宿3選",
+        "文字数": 76,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": false,
+        "PRあり": true
+      },
+      {
+        "id": "p-2026122515-bu5p",
+        "時刻": "15:00",
+        "1行目": "【福井】大浴場がある宿3選",
+        "文字数": 79,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": false,
+        "PRあり": true
+      },
+      {
+        "id": "p-2026122417-5uzb",
+        "時刻": "17:00",
+        "1行目": "3月22日まで、大野市の武家屋敷旧内山家で、冬季限定の「絵障子」が公開される予定",
+        "文字数": 137,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": true,
+        "PRあり": false
+      },
+      {
+        "id": "p-2026122520-i5rk",
+        "時刻": "20:00",
+        "1行目": "12月25日（金）。年内の締め切りまで、あと6日。",
+        "文字数": 203,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": false,
+        "PRあり": true
+      },
+      {
+        "id": "p-2026122421-akv7",
+        "時刻": "21:00",
+        "1行目": "楽天市場で年末の買い物をする人へ。",
+        "文字数": 96,
+        "本文にリンク": false,
+        "続きにリンク": true,
+        "出典元あり": false,
+        "PRあり": true
       }
     ]
   },
@@ -51,13 +128,13 @@
       "ファイル": "ai-posts.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-23 08:27 JST",
+        "時刻": "2026-12-24 08:24 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51197740789"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51463066881"
       },
-      "最後の成功": "2026-12-23 08:27 JST",
-      "今日走ったか": false,
+      "最後の成功": "2026-12-24 08:24 JST",
+      "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
       "最後の失敗": {
@@ -107,13 +184,13 @@
       "ファイル": "beauty-posts.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-23 08:43 JST",
+        "時刻": "2026-12-24 08:40 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51200467102"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51465585132"
       },
-      "最後の成功": "2026-12-23 08:43 JST",
-      "今日走ったか": false,
+      "最後の成功": "2026-12-24 08:40 JST",
+      "今日走ったか": true,
       "24時間の実行": 4,
       "24時間の失敗": 0,
       "最後の失敗": {
@@ -133,14 +210,14 @@
       "ファイル": "health-snapshot.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-24 03:01 JST",
+        "時刻": "2026-12-24 20:12 JST",
         "結果": "in_progress",
-        "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51401365457"
+        "きっかけ": "workflow_run",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51572864370"
       },
-      "最後の成功": "2026-12-23 20:11 JST",
+      "最後の成功": "2026-12-24 03:01 JST",
       "今日走ったか": true,
-      "24時間の実行": 3,
+      "24時間の実行": 2,
       "24時間の失敗": 0,
       "判定": "実行中"
     },
@@ -149,13 +226,13 @@
       "ファイル": "neta-collect.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-23 11:02 JST",
+        "時刻": "2026-12-24 11:20 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51224156286"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51490458666"
       },
-      "最後の成功": "2026-12-23 11:02 JST",
-      "今日走ったか": false,
+      "最後の成功": "2026-12-24 11:20 JST",
+      "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
       "最後の失敗": {
@@ -201,13 +278,13 @@
       "ファイル": "threads-compose.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-23 20:10 JST",
+        "時刻": "2026-12-24 20:10 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51317575817"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51572557201"
       },
-      "最後の成功": "2026-12-23 20:10 JST",
-      "今日走ったか": false,
+      "最後の成功": "2026-12-24 20:10 JST",
+      "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
       "最後の失敗": {
@@ -221,12 +298,12 @@
       "ファイル": "threads-post.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-24 03:00 JST",
+        "時刻": "2026-12-24 20:10 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51401222382"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51572556903"
       },
-      "最後の成功": "2026-12-24 03:00 JST",
+      "最後の成功": "2026-12-24 20:10 JST",
       "今日走ったか": true,
       "24時間の実行": 100,
       "24時間の失敗": 0,
@@ -253,12 +330,12 @@
       "ファイル": "threads-review.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-24 02:12 JST",
+        "時刻": "2026-12-24 19:15 JST",
         "結果": "success",
-        "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51391209667"
+        "きっかけ": "repository_dispatch",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51563533812"
       },
-      "最後の成功": "2026-12-24 02:12 JST",
+      "最後の成功": "2026-12-24 19:15 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -285,16 +362,16 @@
       "ファイル": "pages-build-deployment",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-24 02:28 JST",
-        "結果": "success",
+        "時刻": "2026-12-24 20:12 JST",
+        "結果": "in_progress",
         "きっかけ": "dynamic",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51394590889"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/51572851267"
       },
-      "最後の成功": "2026-12-24 02:28 JST",
+      "最後の成功": "2026-12-24 20:01 JST",
       "今日走ったか": true,
-      "24時間の実行": 16,
+      "24時間の実行": 13,
       "24時間の失敗": 0,
-      "判定": "成功"
+      "判定": "実行中"
     }
   ]
 }
