@@ -88,4 +88,8 @@ def _wait_for_container(
         # テキストは即時に公開できるが、直後の publish が稀に失敗するため少し待つ
         client.sleep(config.publish_delay)
         return
-    client.wait_until_ready(container_id, interval=config.media_publish_delay / 6)
+    # 動画は処理に時間がかかるので、画像より長く待つ（2026-12-28 丸岡城の動画）
+    attempts = 36 if media_type == "VIDEO" else 10
+    client.wait_until_ready(
+        container_id, attempts=attempts, interval=config.media_publish_delay / 6
+    )
