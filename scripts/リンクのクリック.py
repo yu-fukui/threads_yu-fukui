@@ -22,6 +22,7 @@ API = "https://graph.threads.net/v1.0"
 JST = timezone(timedelta(hours=9))
 記録 = Path("insights/リンクのクリック.jsonl")
 見る日数 = int(os.environ.get("LINK_DAYS", "28"))
+残す行数 = 60
 
 
 def get(path: str, **params) -> dict:
@@ -53,10 +54,14 @@ def main() -> None:
                 u = v.get("link_url")
                 if u:
                     日[u] = 日.get(u, 0) + int(v.get("value", 0))
-        日ごと[d.isoformat()] = 日
+        # 0回のリンクは残さない（読む側の 楽天のクリック.py も 0 は飛ばす）。全部のリンクを 0 つきで毎日28日ぶん残していたので、
+        # ファイルが 100MB をこえて push できなくなった（2027-01-01）
+        日ごと[d.isoformat()] = {u: c for u, c in 日.items() if c}
     記録.parent.mkdir(parents=True, exist_ok=True)
-    with 記録.open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"取った日": 今日.isoformat(), "日ごと": 日ごと}, ensure_ascii=False) + "\n")
+    行たち = 記録.read_text(encoding="utf-8").splitlines() if 記録.exists() else []
+    行たち = [l for l in 行たち if l.strip()] + [json.dumps({"取った日": 今日.isoformat(), "日ごと": 日ごと}, ensure_ascii=False)]
+    # 読む側は最後の1行だけ使う。ふり返り用に直近 残す行数 だけ残す
+    記録.write_text("\n".join(行たち[-残す行数:]) + "\n", encoding="utf-8")
     print(f"{len(日ごと)} 日ぶんのリンクのクリックを残しました（合計 {sum(sum(x.values()) for x in 日ごと.values())} 回）")
 
 
