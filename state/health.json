@@ -1,21 +1,14 @@
 {
   "リポジトリ": "yu-fukui/threads_yu-fukui",
-  "作成時刻": "2026-12-31 20:11 JST",
-  "今日": "2026-12-31",
+  "作成時刻": "2027-01-01 03:55 JST",
+  "今日": "2027-01-01",
   "状態": "ok",
   "明日のキュー": {
-    "対象日": "2027-01-01",
-    "本数": 6,
+    "対象日": "2027-01-02",
+    "本数": 0,
     "予定本数": 7,
-    "足りない": 1,
-    "時刻": [
-      "07:00",
-      "09:00",
-      "12:00",
-      "13:00",
-      "20:00",
-      "21:00"
-    ],
+    "足りない": 7,
+    "時刻": [],
     "同じ時刻が2本以上": [],
     "読めない行": [
       1,
@@ -37,68 +30,7 @@
       17,
       18
     ],
-    "投稿": [
-      {
-        "id": "p-2027010107-h4zi",
-        "時刻": "07:00",
-        "1行目": "【石川】浴衣が置いてある宿3選",
-        "文字数": 88,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2027010109-hitsujisaru",
-        "時刻": "09:00",
-        "1行目": "福井県庁の石垣に、お城！？県が復元を進めている坤櫓（ひつじさるやぐら）が、AIに",
-        "文字数": 156,
-        "本文にリンク": false,
-        "続きにリンク": false,
-        "出典元あり": false,
-        "PRあり": false
-      },
-      {
-        "id": "p-2027010112-note-ekimae",
-        "時刻": "12:00",
-        "1行目": "福井駅前・片町のお店を探せるガイドサイト「ふくいエキマエ」を作りました。",
-        "文字数": 149,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": false
-      },
-      {
-        "id": "p-2027010113-jh8p",
-        "時刻": "13:00",
-        "1行目": "【福井】福井駅のまわりに泊まれる宿4選",
-        "文字数": 119,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-beauty-0101-20",
-        "時刻": "20:00",
-        "1行目": "美容液って、開けた日から少しずつ空気に触れる。",
-        "文字数": 127,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      },
-      {
-        "id": "p-2026123121-admm",
-        "時刻": "21:00",
-        "1行目": "楽天市場で初売りを見る人へ。",
-        "文字数": 117,
-        "本文にリンク": false,
-        "続きにリンク": true,
-        "出典元あり": false,
-        "PRあり": true
-      }
-    ]
+    "投稿": []
   },
   "ワークフロー": [
     {
@@ -142,12 +74,12 @@
       "ファイル": "balance-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-31 02:51 JST",
+        "時刻": "2027-01-01 02:58 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52806646435"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/53012807113"
       },
-      "最後の成功": "2026-12-31 02:51 JST",
+      "最後の成功": "2027-01-01 02:58 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -168,7 +100,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52869714086"
       },
       "最後の成功": "2026-12-31 09:21 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 4,
       "24時間の失敗": 0,
       "判定": "成功"
@@ -184,12 +116,12 @@
       "ファイル": "health-snapshot.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-31 20:11 JST",
+        "時刻": "2027-01-01 03:54 JST",
         "結果": "in_progress",
-        "きっかけ": "workflow_run",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52954097966"
+        "きっかけ": "schedule",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/53020763433"
       },
-      "最後の成功": "2026-12-31 03:37 JST",
+      "最後の成功": "2026-12-31 20:11 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -206,7 +138,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52885588196"
       },
       "最後の成功": "2026-12-31 11:21 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 1,
       "24時間の失敗": 0,
       "最後の失敗": {
@@ -226,7 +158,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52905246283"
       },
       "最後の成功": "2026-12-31 13:59 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 1,
       "24時間の失敗": 0,
       "判定": "成功"
@@ -242,7 +174,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52936396834"
       },
       "最後の成功": "2026-12-31 18:04 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 2,
       "24時間の失敗": 0,
       "判定": "成功"
@@ -274,7 +206,7 @@
         "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52953937858"
       },
       "最後の成功": "2026-12-31 20:10 JST",
-      "今日走ったか": true,
+      "今日走ったか": false,
       "24時間の実行": 1,
       "24時間の失敗": 0,
       "最後の失敗": {
@@ -288,12 +220,12 @@
       "ファイル": "threads-post.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-31 20:10 JST",
+        "時刻": "2027-01-01 03:50 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52953942337"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/53020161784"
       },
-      "最後の成功": "2026-12-31 20:10 JST",
+      "最後の成功": "2027-01-01 03:50 JST",
       "今日走ったか": true,
       "24時間の実行": 100,
       "24時間の失敗": 0,
@@ -320,16 +252,25 @@
       "ファイル": "threads-review.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-31 19:15 JST",
-        "結果": "success",
-        "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52946282770"
+        "時刻": "2027-01-01 02:51 JST",
+        "結果": "failure",
+        "きっかけ": "schedule",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/53011739204"
       },
       "最後の成功": "2026-12-31 19:15 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
-      "24時間の失敗": 0,
-      "判定": "成功"
+      "24時間の失敗": 1,
+      "最後の失敗": {
+        "時刻": "2027-01-01 02:51 JST",
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/53011739204",
+        "理由": [
+          "review: Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog",
+          "review: Process completed with exit code 1.",
+          "review: Process completed with exit code 1."
+        ]
+      },
+      "判定": "失敗"
     },
     {
       "名前": "Dependency Graph",
@@ -352,14 +293,14 @@
       "ファイル": "pages-build-deployment",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-31 20:11 JST",
+        "時刻": "2027-01-01 02:59 JST",
         "結果": "success",
         "きっかけ": "dynamic",
-        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/52954087648"
+        "URL": "https://github.com/yu-fukui/threads_yu-fukui/actions/runs/53012838679"
       },
-      "最後の成功": "2026-12-31 20:11 JST",
+      "最後の成功": "2027-01-01 02:59 JST",
       "今日走ったか": true,
-      "24時間の実行": 20,
+      "24時間の実行": 16,
       "24時間の失敗": 0,
       "判定": "成功"
     }
